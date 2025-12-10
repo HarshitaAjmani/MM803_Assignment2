@@ -4,6 +4,8 @@ Assignment 2: Object Segmentation and Tracking
   
 
 gitHub_repo link: https://github.com/HarshitaAjmani/MM803_Assignment2 
+Name: Harshita Ajmani
+ccid: ajmani
 
   
 
